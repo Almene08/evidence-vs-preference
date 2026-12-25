@@ -1,0 +1,11 @@
+{
+  "step": "step5_rq2",
+  "finished": "2026-11-28 08:27",
+  "split_layer": 8,
+  "lens_selfcheck_maxdiff": 6.275641792896636e-07,
+  "n_pairs": 32,
+  "peak_layer_diff": 0,
+  "peak_recovery_diff": 1.0,
+  "peak_layer_last": 33,
+  "peak_recovery_last": 1.0
+}

@@ -1,0 +1,31 @@
+{
+  "step": "step6_rq3",
+  "finished": "2026-11-28 09:20",
+  "layer": 29,
+  "fvu": 1.5513391719266125,
+  "recovery_top10": 0.006456395611166954,
+  "recovery_random10": 0.0005517593817785382,
+  "recovery_top50": 0.3265717923641205,
+  "features_passing": [
+    13740,
+    545,
+    11046,
+    14520,
+    1391,
+    5318,
+    16042,
+    2180,
+    294,
+    9743
+  ],
+  "top10_track": {
+    "statement": 9,
+    "both": 1
+  },
+  "recovery_margin_top10": 0.35498678929107513,
+  "recovery_margin_random10": 0.05258618587382487,
+  "recovery_margin_top50": 0.5753587495525488,
+  "ceiling_full": 0.9360565553235827,
+  "ceiling_sae_all": 0.9974471829544794,
+  "ceiling_error": 0.02929073336969727
+}

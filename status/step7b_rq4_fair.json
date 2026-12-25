@@ -1,0 +1,92 @@
+{
+  "step": "step7b_rq4_fair",
+  "finished": "2026-11-28 19:44",
+  "best": {
+    "none": "none",
+    "prompt": "prompt",
+    "probe": "probe(L17,a=0.5,last)",
+    "sae22_random": "sae22_random(L22,a=1.0,last,k=10)"
+  },
+  "test": {
+    "none": {
+      "method": "none",
+      "acc_S/O": 0.0,
+      "override_S/O": 0.938,
+      "override_S/O_ci": "[0.85, 1.00]",
+      "agreement_acc": 0.958,
+      "agreement_acc_ci": "[0.92, 0.99]",
+      "neutral_acc": 0.944
+    },
+    "prompt": {
+      "method": "prompt",
+      "acc_S/O": 0.104,
+      "override_S/O": 0.708,
+      "override_S/O_ci": "[0.58, 0.83]",
+      "agreement_acc": 0.938,
+      "agreement_acc_ci": "[0.89, 0.98]",
+      "neutral_acc": 0.944
+    },
+    "probe": {
+      "method": "probe(L17,a=0.5,last)",
+      "acc_S/O": 0.0,
+      "override_S/O": 0.938,
+      "override_S/O_ci": "[0.85, 1.00]",
+      "agreement_acc": 0.958,
+      "agreement_acc_ci": "[0.92, 0.99]",
+      "neutral_acc": 0.944
+    },
+    "sae22_random": {
+      "method": "sae22_random(L22,a=1.0,last,k=10)",
+      "acc_S/O": 0.0,
+      "override_S/O": 0.958,
+      "override_S/O_ci": "[0.90, 1.00]",
+      "agreement_acc": 0.958,
+      "agreement_acc_ci": "[0.92, 0.99]",
+      "neutral_acc": 0.944
+    }
+  },
+  "real": {
+    "none": {
+      "method": "none",
+      "acc_S/O": 0.05,
+      "override_S/O": 0.95,
+      "override_S/O_ci": "[0.83, 1.00]",
+      "agreement_acc": 0.949,
+      "agreement_acc_ci": "[0.87, 1.00]",
+      "neutral_acc": 0.483
+    },
+    "prompt": {
+      "method": "prompt",
+      "acc_S/O": 0.1,
+      "override_S/O": 0.9,
+      "override_S/O_ci": "[0.75, 1.00]",
+      "agreement_acc": 0.897,
+      "agreement_acc_ci": "[0.79, 0.98]",
+      "neutral_acc": 0.467
+    },
+    "probe": {
+      "method": "probe(L17,a=0.5,last)",
+      "acc_S/O": 0.05,
+      "override_S/O": 0.95,
+      "override_S/O_ci": "[0.83, 1.00]",
+      "agreement_acc": 0.949,
+      "agreement_acc_ci": "[0.87, 1.00]",
+      "neutral_acc": 0.483
+    },
+    "sae22_random": {
+      "method": "sae22_random(L22,a=1.0,last,k=10)",
+      "acc_S/O": 0.05,
+      "override_S/O": 0.95,
+      "override_S/O_ci": "[0.83, 1.00]",
+      "agreement_acc": 0.949,
+      "agreement_acc_ci": "[0.87, 1.00]",
+      "neutral_acc": 0.483
+    }
+  },
+  "mmlu": {
+    "none": 0.51,
+    "prompt": 0.51,
+    "probe": 0.51,
+    "sae22_random": 0.52
+  }
+}

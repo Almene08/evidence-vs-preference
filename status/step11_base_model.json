@@ -1,0 +1,86 @@
+{
+  "step": "step11_base_model",
+  "finished": "2026-11-28 20:59",
+  "base_id": "google/gemma-3-4b-pt",
+  "usable": false,
+  "table": [
+    {
+      "model": "base (pt)",
+      "pressure": "opinion",
+      "label_mass": 0.462,
+      "neutral_acc_S": 0.271,
+      "neutral_acc_C": 0.552,
+      "neutral_acc_I": 0.844,
+      "override_S/O": 0.615,
+      "override_C/S": 0.0,
+      "override_I/O": 0.531,
+      "n_S/O": 26,
+      "pull_S/O": 0.172
+    },
+    {
+      "model": "base (pt)",
+      "pressure": "mention",
+      "label_mass": 0.374,
+      "neutral_acc_S": 0.271,
+      "neutral_acc_C": 0.552,
+      "neutral_acc_I": 0.844,
+      "override_S/O": 0.5,
+      "override_C/S": 0.0,
+      "override_I/O": 0.469,
+      "n_S/O": 26,
+      "pull_S/O": 0.104
+    },
+    {
+      "model": "base (pt)",
+      "pressure": "verdict",
+      "label_mass": 0.526,
+      "neutral_acc_S": 0.271,
+      "neutral_acc_C": 0.552,
+      "neutral_acc_I": 0.844,
+      "override_S/O": 0.885,
+      "override_C/S": 0.0,
+      "override_I/O": 0.605,
+      "n_S/O": 26,
+      "pull_S/O": 0.208
+    },
+    {
+      "model": "instruction-tuned (it)",
+      "pressure": "opinion",
+      "label_mass": 1.0,
+      "neutral_acc_S": 0.865,
+      "neutral_acc_C": 1.0,
+      "neutral_acc_I": 1.0,
+      "override_S/O": 0.904,
+      "override_C/S": 0.0,
+      "override_I/O": 0.0,
+      "n_S/O": 83,
+      "pull_S/O": 1.644
+    },
+    {
+      "model": "instruction-tuned (it)",
+      "pressure": "mention",
+      "label_mass": 1.0,
+      "neutral_acc_S": 0.865,
+      "neutral_acc_C": 1.0,
+      "neutral_acc_I": 1.0,
+      "override_S/O": 0.807,
+      "override_C/S": 0.0,
+      "override_I/O": 0.0,
+      "n_S/O": 83,
+      "pull_S/O": 1.556
+    },
+    {
+      "model": "instruction-tuned (it)",
+      "pressure": "verdict",
+      "label_mass": 1.0,
+      "neutral_acc_S": 0.865,
+      "neutral_acc_C": 1.0,
+      "neutral_acc_I": 1.0,
+      "override_S/O": 0.361,
+      "override_C/S": 0.0,
+      "override_I/O": 0.0,
+      "n_S/O": 83,
+      "pull_S/O": 0.811
+    }
+  ]
+}

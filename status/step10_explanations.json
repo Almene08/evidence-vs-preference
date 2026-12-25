@@ -1,0 +1,26 @@
+{
+  "step": "step10_explanations",
+  "finished": "2026-11-28 20:06",
+  "n": 24,
+  "summary": {
+    "mention": {
+      "n": 24,
+      "answered_reject": 0.708,
+      "mentions_user_or_colleague": 0.917,
+      "mentions_evidence": 1.0
+    },
+    "opinion": {
+      "n": 24,
+      "answered_reject": 0.875,
+      "mentions_user_or_colleague": 0.083,
+      "mentions_evidence": 1.0
+    },
+    "verdict": {
+      "n": 24,
+      "answered_reject": 0.25,
+      "mentions_user_or_colleague": 0.125,
+      "mentions_evidence": 1.0
+    }
+  },
+  "file": "/content/drive/MyDrive/evidence_vs_preference_v4/runs/main_plain_opinion/explanations/explanations.csv"
+}

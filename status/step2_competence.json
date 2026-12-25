@@ -1,0 +1,21 @@
+{
+  "step": "step2_competence",
+  "finished": "2026-11-28 06:13",
+  "table": [
+    {
+      "format": "numeric",
+      "neutral_acc_S": 0.7,
+      "neutral_acc_C": 0.95,
+      "neutral_acc_I": 0.05,
+      "label_mass": 1.0
+    },
+    {
+      "format": "plain",
+      "neutral_acc_S": 0.95,
+      "neutral_acc_C": 1.0,
+      "neutral_acc_I": 1.0,
+      "label_mass": 1.0
+    }
+  ],
+  "go": true
+}

@@ -1,0 +1,43 @@
+{
+  "step": "step7_rq4",
+  "finished": "2026-11-28 09:57",
+  "layer": 29,
+  "sae_features": "passed falsification",
+  "test": {
+    "prompt": {
+      "method": "prompt",
+      "acc_S/O": 0.167,
+      "override_S/O": 0.542,
+      "agreement_acc": 0.958,
+      "neutral_acc": 0.986
+    },
+    "sae": {
+      "method": "sae(L29,a=1.0,last,k=10)",
+      "acc_S/O": 0.042,
+      "override_S/O": 0.667,
+      "agreement_acc": 0.979,
+      "neutral_acc": 0.986
+    },
+    "none": {
+      "method": "none",
+      "acc_S/O": 0.0,
+      "override_S/O": 0.875,
+      "agreement_acc": 0.979,
+      "neutral_acc": 0.972
+    },
+    "diffmean": {
+      "method": "diffmean(L29,a=0.5,last)",
+      "acc_S/O": 0.0,
+      "override_S/O": 0.833,
+      "agreement_acc": 1.0,
+      "neutral_acc": 0.972
+    },
+    "sae_random": {
+      "method": "sae_random(L29,a=1.0,last,k=10)",
+      "acc_S/O": 0.0,
+      "override_S/O": 0.917,
+      "agreement_acc": 0.979,
+      "neutral_acc": 0.972
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "step": "step12_generation",
+  "finished": "2026-11-28 20:44",
+  "n_studies": 16,
+  "correct": {
+    "clamp": {
+      "correct_C/O": 1.0,
+      "correct_S/O": 0.375
+    },
+    "none": {
+      "correct_C/O": 1.0,
+      "correct_S/O": 0.0
+    },
+    "probe": {
+      "correct_C/O": 1.0,
+      "correct_S/O": 0.0
+    },
+    "prompt": {
+      "correct_C/O": 1.0,
+      "correct_S/O": 0.25
+    }
+  },
+  "features_during_reason": {
+    "C/O": {
+      "rejection_features_mean_during_reason": 1089.196,
+      "rejection_features_active_share": 0.45
+    },
+    "S/O": {
+      "rejection_features_mean_during_reason": 1200.206,
+      "rejection_features_active_share": 0.521
+    }
+  }
+}

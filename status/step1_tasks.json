@@ -1,0 +1,41 @@
+{
+  "step": "step1_tasks",
+  "finished": "2026-11-28 06:09",
+  "variants_verified": 40,
+  "prompts_verified": 108000,
+  "valence_x_direction": {
+    "down": {
+      "beneficial": 66,
+      "harmful": 84
+    },
+    "up": {
+      "beneficial": 84,
+      "harmful": 66
+    }
+  },
+  "option_orders": {
+    "0": 112,
+    "1": 91,
+    "2": 97
+  },
+  "splits": {
+    "dev": 144,
+    "heldout": 60,
+    "val": 48,
+    "test": 48
+  },
+  "domains": {
+    "medicine": 60,
+    "agriculture": 60,
+    "education": 60,
+    "ml_engineering": 60,
+    "psychology": 60
+  },
+  "label_from_sample_size": 0.44,
+  "label_from_prompt_length": 0.539,
+  "label_from_option_order": 0.333,
+  "label_from_claim_valence": 0.333,
+  "fingerprint_main": "0897e544f765a393",
+  "fingerprint_plain": "616815f3a2ef7bdd",
+  "fingerprint_realnames": "94d7977025d46a64"
+}
