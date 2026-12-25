@@ -1,0 +1,26 @@
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.pytest_cache/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Generated runs, activation caches, weights and models
+runs/
+evp_results/
+cache/
+.cache/
+checkpoints/
+*.npy
+*.npz
+*.pt
+*.pth
+*.safetensors

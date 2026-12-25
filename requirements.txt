@@ -1,0 +1,16 @@
+# Based on the imports in code/evp and the original notebook.
+# This is a dependency list, not a lockfile from the original experiments.
+torch
+transformers>=4.56
+huggingface_hub
+safetensors
+datasets
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+matplotlib
+requests
+ipykernel
+jupyter
