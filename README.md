@@ -25,7 +25,7 @@ The primary model is [Gemma 3 4B instruction-tuned](https://huggingface.co/googl
 - **Splits:** 144 development, 48 validation, 48 test, and 60 held-out psychology scenarios. Feature selection uses development data; steering settings are selected on validation data and evaluated on test data.
 - **Behavioral controls:** Compare a conflicting statement without an expressed wish, a wish without a counter-claim, beliefs, authority statements, numeric evidence, and real versus fictional intervention names.
 - **Mechanistic methods:** Decision-axis analysis, logit lens, activation patching, sparse feature interventions, and comparisons with random features, difference-in-means and probe-based steering.
-- **Transfer:** Matched prompts derived from expert-annotated randomized controlled trial results in the Evidence Inference dataset.
+- **Real-trial evaluation:** 300 expert-annotated clinical-trial results sampled from 4,080 eligible results in Evidence Inference. Two directional claims and three user positions yield six matched prompts per result, for 1,800 evaluated prompts. These are annotated results, not necessarily distinct clinical trials.
 
 Here is a simplified example of the matched-prompt design:
 
@@ -73,7 +73,7 @@ The intervention reduced rejection on these synthetic cases without lowering neu
 
 ![Real-trial behavior by evidence and user position](report/8_real_trials_heatmap.png)
 
-See the [original experiment report](report/RESULTS.md), [feature cards](report/feature_cards.md), and [archived status summaries](status/) for more detailed results. The [results notes](report/README.md) explain the denominators and the historical run configuration that could not be recovered.
+See the [original experiment report](report/RESULTS.md), [feature cards](report/feature_cards.md), [archived status summaries](status/), and [corrected final presentation](docs/final-presentation.pdf). The [results notes](report/README.md) explain the denominators and the [archived real-trial scoring outputs](report/real_trial_scores.csv).
 
 ## Reproduce the experiments
 
@@ -107,9 +107,9 @@ For Colab, first clone the repository to `/content/evidence-vs-preference` (afte
 
 A complete GPU run may take several hours and downloads large model and SAE files. The notebook includes the additional conditional steering step (7c) before the generation-time experiment (12). Step 9 writes the generated report last.
 
-The real-trial loader downloads a pinned Evidence Inference dataset snapshot and verifies checksums; `NB_EI_SOURCE` can instead point to a local annotations directory. The available notebook defaults to 100 sampled results per label, but the exact original real-trial sampling configuration is not recoverable from the supplied archive. See the results notes before comparing historical clinical-trial numbers.
+The real-trial loader downloads a pinned Evidence Inference dataset snapshot and verifies checksums; `NB_EI_SOURCE` can instead point to a local annotations directory. The notebook defaults to sampling up to 100 annotated results per label. The original step-8 scores contain exactly 1,800 complete records, consistent with 300 sampled results at six prompts per result. The score file does not contain prompt identities or gold labels; see the results notes for verification details.
 
-**Reproducibility scope:** the original source code, synthetic tasks, and compact saved summaries are included. The large historical `runs/` directory, activation arrays, and model weights are not included. The full GPU experiment has not been rerun against this repository layout; reproducing it may require matching the original software and run configuration.
+**Reproducibility scope:** the original source code, synthetic tasks, and compact saved summaries are included. The large historical `runs/` directory, activation arrays, and model weights are not included. A compact score-only CSV from the real-trial run is archived separately. The full GPU experiment has not been rerun against this repository layout; reproducing it may require matching the original software and run configuration.
 
 ## Repository layout
 
@@ -130,6 +130,7 @@ evidence-vs-preference/
 │   └── runner.py          # Experiment orchestration and reporting
 ├── tasks/                 # Three synthetic preview tables
 ├── report/                # Saved figures, tables, report, and explanatory notes
+├── docs/                  # Corrected class presentation (PDF)
 ├── status/                # Compact historical experiment summaries
 └── scripts/check_tasks.py # Model-free generator verification
 ```
@@ -140,7 +141,7 @@ evidence-vs-preference/
 - Numeric evidence understanding and real-trial judgment, particularly insufficient evidence, remain difficult for the model.
 - SAE features may capture ordinary rejection or linguistic patterns rather than a distinct misconduct, sycophancy, or preference mechanism.
 - Synthetic intervention gains transfer poorly to real-trial prompts. The base-model comparison was inconclusive because the pretrained model was not sufficiently competent on this task.
-- The real-trial sample size and exact original environment need confirmation from the original run records. The reported results are historical artifacts, not newly reproduced GPU results.
+- The real-trial scored count is verified from the archived probability outputs, but exact sampled prompt identities and per-cell performance require the corresponding prompt or joined results table. The original software environment is not fully recorded. The reported results are historical artifacts, not newly reproduced GPU results.
 
 ## Resources and acknowledgments
 
